@@ -10,7 +10,7 @@ import os
 
 ENTRY_TEXT = (
     "One-Pound Roasted-Banana Cake: heat oven to 175C (350F); roast 454g "
-    "very ripe bananas whole for 15 min until skins are truly black and "
+    "very ripe bananas whole for 15 min until skins are coal-black and "
     "the flesh soft and syrupy; cool, peel: under-roasted banana tastes "
     "bland. Weigh 454g each of plain flour, unsalted butter, caster sugar "
     "and shelled eggs (about 9), plus 1 tsp baking powder, 1/2 tsp "
